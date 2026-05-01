@@ -21,8 +21,7 @@ To install it into your normal VS Code profile, build a `.vsix` package:
 
 ```sh
 npm install
-npm run compile
-npx @vscode/vsce package
+npm run package
 code --install-extension turin-0.1.0.vsix
 ```
 
