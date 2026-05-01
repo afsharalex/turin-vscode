@@ -9,18 +9,33 @@ This is the VS Code editor integration for [Turin](https://github.com/afsharalex
 ## Requirements
 
 - VS Code 1.85+
-- Node 20+ (for development)
+- Node 20+
 
-## Build
+## Installation
+
+This extension is not published on the VS Code Marketplace yet. Install or run it manually from this repository.
+
+For development, open this directory in VS Code and press `F5`. VS Code launches an Extension Development Host with Turin loaded.
+
+To install it into your normal VS Code profile, build a `.vsix` package:
 
 ```sh
 npm install
 npm run compile
+npx @vscode/vsce package
+code --install-extension turin-0.1.0.vsix
+```
+
+If the generated filename differs, use the `.vsix` filename printed by the package command.
+
+## Development
+
+```sh
+npm install
+npm run watch
 ```
 
 `npm run watch` runs the TypeScript compiler in watch mode for iterative development.
-
-To try it out: open the directory in VS Code and press `F5` to launch an Extension Development Host with this extension loaded.
 
 ## Commands
 
