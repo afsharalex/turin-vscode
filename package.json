@@ -1,0 +1,48 @@
+{
+  "name": "turin",
+  "displayName": "Turin",
+  "description": "Play guided codebase tours from a .turin/ directory",
+  "version": "0.1.0",
+  "publisher": "turin",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Education"
+  ],
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "onCommand:turin.start"
+  ],
+  "contributes": {
+    "commands": [
+      { "command": "turin.start", "title": "Turin: Start tour" },
+      { "command": "turin.next",  "title": "Turin: Next stop" },
+      { "command": "turin.prev",  "title": "Turin: Previous stop" },
+      { "command": "turin.goto",  "title": "Turin: Go to stop…" },
+      { "command": "turin.quit",  "title": "Turin: Quit tour" },
+      { "command": "turin.list",  "title": "Turin: List stops" }
+    ],
+    "configuration": {
+      "title": "Turin",
+      "properties": {
+        "turin.highlight.background": {
+          "type": "string",
+          "default": "rgba(58, 58, 78, 0.55)",
+          "description": "Background color used to highlight the anchor region."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch":   "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node":   "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "typescript":    "^5.0.0"
+  }
+}
